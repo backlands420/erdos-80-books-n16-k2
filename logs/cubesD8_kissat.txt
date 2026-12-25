@@ -1,0 +1,17 @@
+cubes_k2E58/cube_D8_000.cnf rc=20 t=7.571677643
+cubes_k2E58/cube_D8_001.cnf rc=20 t=8.564554750
+cubes_k2E58/cube_D8_002.cnf rc=20 t=32.044056054
+cubes_k2E58/cube_D8_003.cnf rc=20 t=38.981770760
+cubes_k2E58/cube_D8_004.cnf rc=20 t=.921494911
+cubes_k2E58/cube_D8_005.cnf rc=20 t=.384565220
+cubes_k2E58/cube_D8_006.cnf rc=20 t=28.514387153
+cubes_k2E58/cube_D8_007.cnf rc=20 t=68.273798117
+cubes_k2E58/cube_D8_008.cnf rc=20 t=86.082113249
+cubes_k2E58/cube_D8_009.cnf rc=20 t=156.298216461
+cubes_k2E58/cube_D8_010.cnf rc=20 t=9.046146903
+cubes_k2E58/cube_D8_011.cnf rc=20 t=4.982997190
+cubes_k2E58/cube_D8_012.cnf rc=20 t=43.917745151
+cubes_k2E58/cube_D8_013.cnf rc=20 t=106.837564367
+cubes_k2E58/cube_D8_014.cnf rc=20 t=284.577512208
+cubes_k2E58/cube_D8_015.cnf rc=20 t=82.232462884
+cubes_k2E58/cube_D8_016.cnf rc=20 t=257.925141462
