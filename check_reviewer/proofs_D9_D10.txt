@@ -1,0 +1,60 @@
+n=16 E=58 D=10 type=2P2P2P2P2P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P2P2P4P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P2P2P4C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P2P3C3C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P2P3C3P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P2P3P3P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P2P6P cadical_rc=20 solve=1s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P3P5P cadical_rc=20 solve=1s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P2P6C cadical_rc=20 solve=1s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P3P5C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P3C5P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P3C5C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P4P4P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=10 type=2P4C4P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=10 type=2P4C4C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=10 type=2P8P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=2P8C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3P3P4P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3P3P4C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3P7C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=10 type=3P7P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=10 type=3C3C4P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3C3P4C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3C3P4P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3C3C4C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3C7P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=3C7C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=4P6P cadical_rc=20 solve=1s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=4C6P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=4P6C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=4C6C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=5P5P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=10 type=5C5P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=10 type=10P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=5C5C cadical_rc=20 solve=1s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=10 type=10C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=2P2P2P3C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=2P2P2P3P cadical_rc=20 solve=1s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=2P2P5P cadical_rc=20 solve=1s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=9 type=2P2P5C cadical_rc=20 solve=1s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=9 type=2P3C4P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=9 type=2P3C4C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=2P3P4P cadical_rc=20 solve=2s drat=[s VERIFIED ] check=2s
+n=16 E=58 D=9 type=2P3P4C cadical_rc=20 solve=3s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=9 type=2P7P cadical_rc=20 solve=3s drat=[s VERIFIED ] check=2s
+n=16 E=58 D=9 type=3P6P cadical_rc=20 solve=2s drat=[s VERIFIED ] check=2s
+n=16 E=58 D=9 type=2P7C cadical_rc=20 solve=7s drat=[s VERIFIED ] check=6s
+n=16 E=58 D=9 type=3C3P3P cadical_rc=20 solve=1s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=3P6C cadical_rc=20 solve=4s drat=[s VERIFIED ] check=2s
+n=16 E=58 D=9 type=3C3C3P cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=3C3C3C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=3C6P cadical_rc=20 solve=1s drat=[s VERIFIED ] check=1s
+n=16 E=58 D=9 type=3P3P3P cadical_rc=20 solve=9s drat=[s VERIFIED ] check=8s
+n=16 E=58 D=9 type=4P5P cadical_rc=20 solve=2s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=9 type=4P5C cadical_rc=20 solve=4s drat=[s VERIFIED ] check=2s
+n=16 E=58 D=9 type=4C5P cadical_rc=20 solve=4s drat=[s VERIFIED ] check=2s
+n=16 E=58 D=9 type=3C6C cadical_rc=20 solve=8s drat=[s VERIFIED ] check=6s
+n=16 E=58 D=9 type=9P cadical_rc=20 solve=3s drat=[s VERIFIED ] check=3s
+n=16 E=58 D=9 type=4C5C cadical_rc=20 solve=10s drat=[s VERIFIED ] check=6s
+n=16 E=58 D=9 type=9C cadical_rc=20 solve=12s drat=[s VERIFIED ] check=10s

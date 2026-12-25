@@ -1,0 +1,8 @@
+n=16 E=58 D=8 type=2P3C3C cadical_rc=20 solve=0s drat=[s VERIFIED ] check=0s
+n=16 E=58 D=8 type=2P3C3P cadical_rc=20 solve=4s drat=[s VERIFIED ] check=3s
+n=16 E=58 D=8 type=3C5C cadical_rc=20 solve=3s drat=[s VERIFIED ] check=2s
+n=16 E=58 D=8 type=2P2P2P2P cadical_rc=20 solve=10s drat=[s VERIFIED ] check=7s
+n=16 E=58 D=8 type=3C5P cadical_rc=20 solve=29s drat=[s VERIFIED ] check=19s
+n=16 E=58 D=8 type=2P3P3P cadical_rc=20 solve=401s drat=[s VERIFIED ] check=414s
+n=16 E=58 D=8 type=2P6P cadical_rc=20 solve=520s drat=[] check=443s
+n=16 E=58 D=8 type=2P2P4P cadical_rc=20 solve=680s drat=[] check=314s

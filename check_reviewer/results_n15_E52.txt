@@ -1,0 +1,7 @@
+n=15 E=52 D=14 type=none rc=20 t=.090141905
+n=15 E=52 D=13 type=none rc=20 t=.093110674
+n=15 E=52 D=12 type=none rc=20 t=.251180577
+n=15 E=52 D=11 type=none rc=20 t=1.443441876
+n=15 E=52 D=10 type=none rc=20 t=59.017063338
+Terminated
+n=15 E=52 D=9 type=none rc=143 t=638.132621544
